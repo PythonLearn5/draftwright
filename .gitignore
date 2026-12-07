@@ -10,3 +10,4 @@ __pycache__/
 
 /python/draftwright/_native*.so
 /python/draftwright/_native*.pyd
+/.idea/
